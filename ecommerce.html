@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Borsha | Rain gear in colours that show up</title>
+<meta name="description" content="A demo online shop for Borsha, an invented rain gear brand selling umbrellas, raincoats, hats and bags. Visitors can recolour the hero umbrella, filter and sort products, save favourites and fill a cart. Bright monsoon-themed storefront.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ecommercestyle.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="logo" href="#top">Borsha</a>
+<nav id="nav" aria-label="Main"><a href="#shop">Shop</a><a href="#why">Why Borsha</a><a href="#help">Help</a></nav>
+<button id="open" aria-haspopup="dialog">Cart (<span id="count">0</span>)</button>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+</div>
+</header>
+
+<main id="top">
+<div class="wrap hero">
+<div>
+<h1>Grey skies need louder umbrellas.</h1>
+<p>Rain gear made for flooded footpaths, crowded buses and sudden downpours. Pick a colour you can spot from across the street.</p>
+<a class="btn" href="#shop">Shop rain gear</a>
+</div>
+<div class="stage">
+<div class="rain" aria-hidden="true"></div>
+<div id="heroArt"></div>
+<div class="swatches" id="swatches" aria-label="Umbrella colour"></div>
+<p id="colourName" style="position:relative"></p>
+</div>
+</div>
+
+<div class="promo"><div class="wrap">
+<strong>Dry season sale: 10% off everything</strong>
+<span>Buy now, be ready for June. Use code <b>DRYDAYS10</b> in your cart.</span>
+</div></div>
+
+<section class="wrap" id="shop">
+<h2>Shop the collection</h2>
+<div class="tools">
+<div id="filters" style="display:contents"></div>
+<input id="search" type="search" placeholder="Search products" aria-label="Search products">
+<select id="sort" aria-label="Sort products"><option value="">Featured</option><option value="1">Price: low to high</option><option value="-1">Price: high to low</option></select>
+</div>
+<div class="grid" id="grid"></div>
+</section>
+
+<section class="wrap" id="why">
+<h2>Built for real monsoons</h2>
+<div class="why">
+<div><h3>Wind-ready frames</h3><p>Flexible fibreglass ribs bend in a gust and spring back.</p></div>
+<div><h3>Quick to dry</h3><p>Water-repellent fabric shakes off before you reach your desk.</p></div>
+<div><h3>Repairs, not replacements</h3><p>Broken rib or torn strap? We fix it free for one year.</p></div>
+</div>
+</section>
+
+<section class="wrap" id="help">
+<h2>Before you order</h2>
+<details><summary>How long does delivery take?</summary><p>Three to six working days across India.</p></details>
+<details><summary>Is shipping free?</summary><p>Yes, on orders of ₹1,999 or more. Below that it costs ₹99.</p></details>
+<details><summary>Can I return something?</summary><p>Unused items can be returned within 14 days.</p></details>
+</section>
+
+<div class="join"><div class="wrap">
+<h2>Get the first-rain alert</h2>
+<form id="form" novalidate>
+<input class="field" id="email" type="email" placeholder="you@example.com" aria-label="Email address">
+<button class="btn">Sign me up</button>
+</form>
+<p id="msg" role="status"></p>
+</div></div>
+</main>
+<footer class="wrap">© 2026 Borsha. A concept store: no real orders or payments are taken.</footer>
+
+<dialog id="cart" aria-label="Your cart">
+<button class="close" data-close>Close</button>
+<h2>Your cart</h2>
+<div id="lines"></div>
+<div id="summary">
+<p id="ship" style="margin-top:16px"></p><progress id="bar" max="1999" value="0"></progress>
+<div class="tools" style="margin:16px 0"><input id="code" placeholder="Promo code" aria-label="Promo code" style="margin:0;flex:1"><button id="apply">Apply</button></div>
+<div id="totals"></div>
+<button class="btn" id="checkout" style="width:100%;margin-top:16px">Check out</button>
+</div>
+</dialog>
+<dialog id="quick" aria-label="Product details"><button class="close" data-close>Close</button><div id="detail"></div></dialog>
+<div id="toast" role="status"></div>
+
+<script src="main.js"></script>
+</body>
+</html>
